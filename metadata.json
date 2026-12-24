@@ -1,0 +1,6 @@
+{
+  "name": "TutorHub AZ — Repetitor İdarəetmə Platforması",
+  "description": "Repetitor müəllimlər üçün qrup, şagird, davamiyyət, dərs hazırlığı, ev tapşırığı, dərs arxivi və valideyn əlaqəsi idarəetmə platforması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
